@@ -1,5 +1,7 @@
 # Cryptography.Fernet
 ```
+from cryptography.fernet import Fernet
+
 # key generation
 key = Fernet.generate_key()
 
