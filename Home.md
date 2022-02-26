@@ -7,4 +7,4 @@ Quick-n-dirty explanations and boiler-plates for how to do anything!
 
 - **Defensive**
   - [Encryption](./Security#encryption)
-  - [Hashing]
+  - [Hashing](./Security#hashing)
