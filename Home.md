@@ -6,5 +6,5 @@ Quick-n-dirty explanations and boiler-plates for how to do anything!
 ## Security
 
 - **Defensive**
-  - [Encryption](./Python3 Encryption Methods)
+  - [Encryption](./Python3-Encryption-Methods)
   - [Hashing]
