@@ -5,7 +5,7 @@
 
 ## Defensive
 ### Encryption
-#### Python3 Encryption Methods
+#### Python3 Methods
 ##### Cryptography.Fernet
 ```
 from cryptography.fernet import Fernet
@@ -53,3 +53,5 @@ decrypted = fernet.decrypt(encrypted)
 with open('nba.csv', 'wb') as dec_file:
     dec_file.write(decrypted)
 ```
+
+### Hashing
