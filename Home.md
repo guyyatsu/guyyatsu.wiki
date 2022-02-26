@@ -5,7 +5,10 @@ Welcome to the guyyatsu wiki!
 
 ## Knowledgebase
 
+
 ### Security
+
+#### Offensive
 
 #### Defensive
 - [Encryption](./knowledgebase/security/defensive/file-encryption)
