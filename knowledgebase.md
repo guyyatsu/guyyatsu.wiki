@@ -1,7 +1,6 @@
 # File-Encryption in Python3
 
 ## Cryptography.Fernet
-Generate a new key:
 ```
 # key generation
 key = Fernet.generate_key()
