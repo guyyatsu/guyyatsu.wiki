@@ -55,3 +55,4 @@ with open('nba.csv', 'wb') as dec_file:
 ```
 
 ### Hashing
+#### Python3 Methods
