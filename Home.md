@@ -6,5 +6,5 @@ Quick-n-dirty explanations and boiler-plates for how to do anything!
 ## Security
 
 - **Defensive**
-  - [Encryption](./file_encryption)
+  - [Encryption](knowledgebase/security/defensive/file_encryption)
   - [Hashing]
