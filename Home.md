@@ -8,5 +8,5 @@ Welcome to the guyyatsu wiki!
 ### Security
 
 #### Defensive
-- [Encryption](knowledgebase/security/defensive/file-encryption)
-- [Hashing](knowledgebase/security/defensive/hashing)
+- [Encryption](./knowledgebase/security/defensive/file-encryption)
+- [Hashing](./knowledgebase/security/defensive/hashing)
