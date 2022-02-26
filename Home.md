@@ -1,15 +1,10 @@
 Welcome to the guyyatsu wiki!
 
+# Knowledgebase
+Quick-n-dirty explanations and boiler-plates for how to do anything!
 
-# Page Directory
+## Security
 
-## Knowledgebase
-
-
-### Security
-
-#### Offensive
-
-#### Defensive
-- [Encryption](./knowledgebase/security/defensive/file-encryption)
-- [Hashing](./knowledgebase/security/defensive/hashing)
+- **Defensive**
+  - [Encryption](./file_encryption)
+  - [Hashing]
