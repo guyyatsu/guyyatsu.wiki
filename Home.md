@@ -10,4 +10,4 @@ Quick-n-dirty explanations and boiler-plates for how to do anything!
 
 
 ## **System Ricing**
-- [Color Terminal](./SystemRicing#color_terminal)
+- [Color Terminal](./SystemRicing)
