@@ -7,7 +7,7 @@ alias diff='diff --color=auto'
 alias grep='grep --color=auto'
 alias ip='ip -color=auto'
 export LESS='-R --use-color -Dd+r$Du+b'
-dmesg --color=always | less
+alias dmesg="dmesg --color=always | less"
 alias ls='ls --color=auto'
 export MANPAGER="less -R --use-color -Dd+r -Du+b"
 ```
